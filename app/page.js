@@ -143,8 +143,26 @@ export default function HomePage() {
         <SectionLabel number="02" right="BUILT, TESTED, LEARNED FROM">Selected work</SectionLabel>
         <div className="section-heading-row"><div><p className="eyebrow">A few coordinates along the way</p><h2 className="display-title" id="work-title">Selected <em>work</em></h2></div><p className="heading-aside">Projects where intelligent systems<br />meet practical interfaces.</p></div>
 
-        <Reveal as="article" className="project project-chest">
-          <div className="project-head"><div><span className="project-number">01 / COMPUTER VISION</span><h3>ChestVision <em>AI</em></h3></div><div className="project-head-actions"><span className="project-status">Research / educational prototype</span><a className="project-link" href="https://github.com/Sandesh64753/chest-X-ray" target="_blank" rel="noreferrer">View source <ArrowUpRight size={14} aria-hidden="true" /></a></div></div>
+        <Reveal as="article" className="project project-video-assistant">
+          <div className="project-head"><div><span className="project-number">01 / GENERATIVE AI</span><h3>AI Video <em>Assistant</em></h3></div><div className="project-head-actions"><span className="project-status">Video & meeting intelligence</span><a className="project-link" href="https://github.com/Sandesh64753/AI-Video-Assistance" target="_blank" rel="noreferrer">View source <ArrowUpRight size={14} aria-hidden="true" /></a></div></div>
+          <p className="project-summary">Turns long videos, lectures and recorded meetings into searchable knowledge: structured summaries, decisions, action items and transcript-grounded answers.</p>
+          <ProjectGallery className="video-assistant-gallery" images={[
+            { src: "/assets/projects/video-assistant-input.png", alt: "Video Assistant home screen with YouTube URL and local upload options", caption: "01 — Video and audio intake" },
+            { src: "/assets/projects/video-assistant-overview.png", alt: "Video analysis overview with generated title and structured summary", caption: "02 — Structured video summary" },
+            { src: "/assets/projects/video-assistant-qa.png", alt: "Follow-up questions answered from video transcript context", caption: "03 — Context-aware questions" },
+            { src: "/assets/projects/video-assistant-follow-up.png", alt: "More transcript-grounded answers in the Video Assistant chat", caption: "04 — Retrieved transcript insights" },
+            { src: "/assets/projects/video-assistant-history.png", alt: "A second analyzed video shown in the persistent analysis history", caption: "05 — Analysis history" },
+          ]} />
+          <div className="project-info-grid">
+            <div><span className="meta-label">MY CONTRIBUTION</span><p>Built a modular pipeline for media ingestion, audio normalization and chunking, bilingual transcription, summaries, insight extraction, persistent history and follow-up Q&A.</p></div>
+            <div><span className="meta-label">TOOLS & METHODS</span><p>Python · Streamlit · LangChain · Groq · Whisper · Sarvam AI · Sentence Transformers · ChromaDB · FFmpeg</p></div>
+            <div><span className="meta-label">HOW IT WORKS</span><p>Transcripts are embedded and retrieved from per-video collections so answers can use relevant source context across later questions.</p></div>
+          </div>
+          <div className="tag-row"><span>Generative AI</span><span>Speech recognition</span><span>RAG</span><span>Vector search</span><span>Meeting intelligence</span></div>
+        </Reveal>
+
+        <Reveal as="article" className="project project-chest" delay={0.06}>
+          <div className="project-head"><div><span className="project-number">02 / COMPUTER VISION</span><h3>ChestVision <em>AI</em></h3></div><div className="project-head-actions"><span className="project-status">Research / educational prototype</span><a className="project-link" href="https://github.com/Sandesh64753/chest-X-ray" target="_blank" rel="noreferrer">View source <ArrowUpRight size={14} aria-hidden="true" /></a></div></div>
           <p className="project-summary">An explainable chest X-ray analysis prototype bringing classification, lung segmentation and visual interpretation into one workflow.</p>
           <ProjectGallery className="chest-gallery" images={[
             { src: "/assets/projects/chestvision-dashboard.png", alt: "ChestVision AI dashboard showing analysis, comparison and explainability features", caption: "01 — System overview", sizes: "(max-width: 700px) 100vw, 65vw" },
@@ -159,8 +177,8 @@ export default function HomePage() {
           <div className="tag-row"><span>Explainable AI</span><span>Medical imaging</span><span>Segmentation</span><span>Full-stack ML</span></div>
         </Reveal>
 
-        <Reveal as="article" className="project project-return" delay={0.06}>
-          <div className="project-head"><div><span className="project-number">02 / APPLIED MACHINE LEARNING</span><h3>Product Return <em>Intelligence</em></h3></div><div className="project-head-actions"><a className="project-link" href="https://return-risk-intelligence.onrender.com" target="_blank" rel="noreferrer">Live app <ArrowUpRight size={14} aria-hidden="true" /></a><a className="project-link" href="https://github.com/Sandesh64753/Return-Risk-Intelligence" target="_blank" rel="noreferrer">View repository <ArrowUpRight size={14} aria-hidden="true" /></a></div></div>
+        <Reveal as="article" className="project project-return" delay={0.08}>
+          <div className="project-head"><div><span className="project-number">03 / APPLIED MACHINE LEARNING</span><h3>Product Return <em>Intelligence</em></h3></div><div className="project-head-actions"><a className="project-link" href="https://return-risk-intelligence.onrender.com" target="_blank" rel="noreferrer">Live app <ArrowUpRight size={14} aria-hidden="true" /></a><a className="project-link" href="https://github.com/Sandesh64753/Return-Risk-Intelligence" target="_blank" rel="noreferrer">View repository <ArrowUpRight size={14} aria-hidden="true" /></a></div></div>
           <p className="project-summary">A multi-tenant platform that estimates return risk before an e-commerce order ships, with analytics that keep predictions separate from verified outcomes.</p>
           <ProjectGallery className="return-gallery" images={[
             { src: "/assets/projects/returnrisk-dashboard.png", alt: "ReturnRisk operations dashboard with company metrics and observed return categories", caption: "01 — Operations dashboard", sizes: "(max-width: 700px) 100vw, 70vw" },
@@ -174,8 +192,8 @@ export default function HomePage() {
           <div className="tag-row"><span>Applied ML</span><span>Risk analytics</span><span>Multi-tenant</span><span>Product engineering</span></div>
         </Reveal>
 
-        <Reveal as="article" className="project project-forever" delay={0.08}>
-          <div className="project-head"><div><span className="project-number">03 / FULL-STACK DEVELOPMENT</span><h3>ForeverBuy.in</h3></div><span className="project-status">MERN e-commerce platform</span></div>
+        <Reveal as="article" className="project project-forever" delay={0.1}>
+          <div className="project-head"><div><span className="project-number">04 / FULL-STACK DEVELOPMENT</span><h3>ForeverBuy.in</h3></div><span className="project-status">MERN e-commerce platform</span></div>
           <div className="forever-content">
             <ProjectGallery className="forever-preview-gallery" images={[
               { src: "/assets/foreverbuy-storefront.png", alt: "ForeverBuy.in storefront homepage with its latest arrivals banner and collection navigation", caption: "Customer storefront", sizes: "(max-width: 700px) 100vw, 55vw" },
@@ -191,23 +209,6 @@ export default function HomePage() {
               <div className="tag-row"><span>React</span><span>Node.js</span><span>MongoDB</span><span>Stripe</span><span>Cloudinary</span></div>
             </div>
           </div>
-        </Reveal>
-        <Reveal as="article" className="project project-video-assistant" delay={0.1}>
-          <div className="project-head"><div><span className="project-number">04 / GENERATIVE AI</span><h3>AI Video <em>Assistant</em></h3></div><span className="project-status">Video & meeting intelligence</span></div>
-          <p className="project-summary">Turns long videos, lectures and recorded meetings into searchable knowledge: structured summaries, decisions, action items and transcript-grounded answers.</p>
-          <ProjectGallery className="video-assistant-gallery" images={[
-            { src: "/assets/projects/video-assistant-input.png", alt: "Video Assistant home screen with YouTube URL and local upload options", caption: "01 — Video and audio intake" },
-            { src: "/assets/projects/video-assistant-overview.png", alt: "Video analysis overview with generated title and structured summary", caption: "02 — Structured video summary" },
-            { src: "/assets/projects/video-assistant-qa.png", alt: "Follow-up questions answered from video transcript context", caption: "03 — Context-aware questions" },
-            { src: "/assets/projects/video-assistant-follow-up.png", alt: "More transcript-grounded answers in the Video Assistant chat", caption: "04 — Retrieved transcript insights" },
-            { src: "/assets/projects/video-assistant-history.png", alt: "A second analyzed video shown in the persistent analysis history", caption: "05 — Analysis history" },
-          ]} />
-          <div className="project-info-grid">
-            <div><span className="meta-label">MY CONTRIBUTION</span><p>Built a modular pipeline for media ingestion, audio normalization and chunking, bilingual transcription, summaries, insight extraction, persistent history and follow-up Q&A.</p></div>
-            <div><span className="meta-label">TOOLS & METHODS</span><p>Python · Streamlit · LangChain · Groq · Whisper · Sarvam AI · Sentence Transformers · ChromaDB · FFmpeg</p></div>
-            <div><span className="meta-label">HOW IT WORKS</span><p>Transcripts are embedded and retrieved from per-video collections so answers can use relevant source context across later questions.</p></div>
-          </div>
-          <div className="tag-row"><span>Generative AI</span><span>Speech recognition</span><span>RAG</span><span>Vector search</span><span>Meeting intelligence</span></div>
         </Reveal>
         <p className="more-work-note"><span>↳</span> Other experiments are included in the project archive below; each is labeled as additional work until its current status and repository are confirmed.</p>
       </section>
