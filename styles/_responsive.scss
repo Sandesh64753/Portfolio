@@ -61,6 +61,7 @@
   .project-status { text-align: left; }
   .project-summary { margin-bottom: 18px; font-size: 12px; }
   .chest-gallery { grid-template-columns: 1fr 1fr; grid-template-rows: auto auto; }
+  .video-assistant-gallery { grid-template-columns: 1fr; }
   .chest-gallery .project-shot:first-child { grid-row: auto; grid-column: span 2; min-height: 205px; aspect-ratio: 16 / 9; }
   .chest-gallery .project-shot:not(:first-child) { min-height: 105px; }
   .project-shot figcaption { padding: 22px 8px 7px; font-size: 6px; }

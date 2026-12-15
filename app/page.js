@@ -192,6 +192,23 @@ export default function HomePage() {
             </div>
           </div>
         </Reveal>
+        <Reveal as="article" className="project project-video-assistant" delay={0.1}>
+          <div className="project-head"><div><span className="project-number">04 / GENERATIVE AI</span><h3>AI Video <em>Assistant</em></h3></div><span className="project-status">Video & meeting intelligence</span></div>
+          <p className="project-summary">Turns long videos, lectures and recorded meetings into searchable knowledge: structured summaries, decisions, action items and transcript-grounded answers.</p>
+          <ProjectGallery className="video-assistant-gallery" images={[
+            { src: "/assets/projects/video-assistant-input.png", alt: "Video Assistant home screen with YouTube URL and local upload options", caption: "01 — Video and audio intake" },
+            { src: "/assets/projects/video-assistant-overview.png", alt: "Video analysis overview with generated title and structured summary", caption: "02 — Structured video summary" },
+            { src: "/assets/projects/video-assistant-qa.png", alt: "Follow-up questions answered from video transcript context", caption: "03 — Context-aware questions" },
+            { src: "/assets/projects/video-assistant-follow-up.png", alt: "More transcript-grounded answers in the Video Assistant chat", caption: "04 — Retrieved transcript insights" },
+            { src: "/assets/projects/video-assistant-history.png", alt: "A second analyzed video shown in the persistent analysis history", caption: "05 — Analysis history" },
+          ]} />
+          <div className="project-info-grid">
+            <div><span className="meta-label">MY CONTRIBUTION</span><p>Built a modular pipeline for media ingestion, audio normalization and chunking, bilingual transcription, summaries, insight extraction, persistent history and follow-up Q&A.</p></div>
+            <div><span className="meta-label">TOOLS & METHODS</span><p>Python · Streamlit · LangChain · Groq · Whisper · Sarvam AI · Sentence Transformers · ChromaDB · FFmpeg</p></div>
+            <div><span className="meta-label">HOW IT WORKS</span><p>Transcripts are embedded and retrieved from per-video collections so answers can use relevant source context across later questions.</p></div>
+          </div>
+          <div className="tag-row"><span>Generative AI</span><span>Speech recognition</span><span>RAG</span><span>Vector search</span><span>Meeting intelligence</span></div>
+        </Reveal>
         <p className="more-work-note"><span>↳</span> Other experiments are included in the project archive below; each is labeled as additional work until its current status and repository are confirmed.</p>
       </section>
 
